@@ -39,7 +39,7 @@ No external validation; no subgroup analysis; merged datasets with unmeasured do
 | Over-trust in heatmaps | Limitations stated | Open |
 
 ## Verification evidence (IEC 62304 language)
-Held-out metrics, confusion matrices (`docs/img/`), Grad-CAM samples (`results/`), `test_gradcam.py`. No CI, requirements specification or risk file (`TODO`).
+Held-out metrics, confusion matrices (`docs/img/`), Grad-CAM samples (`results/`), `test_gradcam.py`, `tests/` and CI (code paths only, not accuracy). No requirements specification or risk file (`TODO`).
 
 ## Next steps (README ranking)
 Checkpoint ensemble, temperature scaling, focal loss, retinal-pretrained backbone, external validation.

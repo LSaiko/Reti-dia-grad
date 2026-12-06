@@ -39,4 +39,4 @@ APTOS 2019 + EyePACS (~90k source images) as ImageFolder train/val/test
 | Subgroup disparity | No subgroup analysis | None | Open |
 
 ## Verification (IEC 62304 language)
-`test_gradcam.py`; held-out evaluation outputs. No CI workflow (`TODO`).
+`tests/test_synthetic.py` (10 CPU tests, synthetic data), `test_gradcam.py`, CI in `.github/workflows/tests.yml`; held-out evaluation outputs.

@@ -2,7 +2,10 @@
 
 Dates from git history (19 commits, 2026-09-10 to 2026-09-12).
 
-## Unreleased (branch `docs/claude-docs-and-model-cards`)
+## Unreleased (branch `ci/add-tests-and-ci`)
+- Tests: `tests/test_synthetic.py` (10 pytest tests: data de-leaking, class weights, model freezing, Grad-CAM, predict errors, evaluate) and GitHub Actions `tests.yml`.
+
+## Docs (branch `docs/claude-docs-and-model-cards`)
 - Docs: add `CLAUDE.md`, `overview_architecture.md`, `MODEL_CARD.md`, this changelog.
 
 ## 2026-09-12

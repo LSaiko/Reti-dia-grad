@@ -17,7 +17,7 @@ Softmax over 5 grades. Portfolio three-band routing (HIGH >= 0.80, AMBIGUOUS 0.5
 python train.py --no-freeze --lr 3e-4 --backbone-lr 3e-5 --boost-class 1 --boost-factor 4.0   # boosted run (see README for full recipe)
 python evaluate.py ...          # QWK, accuracy, referable-DR sens/spec, confusion matrix
 python predict.py <image>       # single image + Grad-CAM
-pytest test_gradcam.py
+pytest -q                  # tests/test_synthetic.py (synthetic, CPU); also python test_gradcam.py
 ```
 (`TODO`: confirm exact CLI flags with `--help` before quoting.)
 
