@@ -128,11 +128,12 @@ Status key: `[x]` done · `[~]` in progress · `[ ]` todo · `[?]` decision need
       are coarse 30×-upsampled blobs, and heat often sits near the fundus border rather than on
       vessels/lesions. Documented as an open caveat (6d547e3) — could be genuine border
       sensitivity or just the coarse resolution, not distinguished.
-- [ ] **Not done: put actual overlay images in the README** (sent to user via chat, not
-      committed/embedded — a private GitHub repo can embed images via `results/*.png` links,
-      or upload to an `docs/img/` folder and reference by relative path)
-- [ ] Follow-up on the border finding: try a shallower target layer (e.g. next-to-last block,
-      higher spatial res) and re-review whether the border concentration persists
+- [x] **Overlay images in the README** — done: confusion matrices embedded and Grad-CAM gallery
+      added (0699019; `_fine` set 17538f3). Evidence: README Grad-CAM table shows 4 of 5 grades
+      (grade 1 row not present; TODO owner). Images in `docs/img/`.
+- [x] Follow-up on the border finding: shallower target layer `blocks[4]` (19x19) tried and
+      re-reviewed; border heat reduced but a residual padding-edge artifact remains (documented
+      in README). Evidence: 17538f3 (`model.py` `target_layer()` → `blocks[4]`).
 
 ## 6. Inference deliverable
 
