@@ -1,5 +1,9 @@
 # Diabetic Retinopathy Grading — EfficientNet-B3
 
+[![Tests](https://github.com/LSaiko/Reti-dia-grad/actions/workflows/tests.yml/badge.svg)](https://github.com/LSaiko/Reti-dia-grad/actions/workflows/tests.yml)
+[![Python 3.11](https://img.shields.io/badge/python-3.11-22d3ee)](.github/workflows/tests.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 A 5-class diabetic retinopathy (DR) severity classifier for retinal fundus
 photographs, with Grad-CAM explainability. Grades follow the international
 clinical scale: 0 No DR, 1 Mild, 2 Moderate, 3 Severe, 4 Proliferative.

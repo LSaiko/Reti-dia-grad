@@ -2,6 +2,9 @@
 
 Dates from git history (19 commits, 2026-09-10 to 2026-09-12).
 
+## Unreleased
+- Docs: add CI status, Python version and license badges to the top of `README.md`.
+
 ## 2026-12-06 (branch `chore/tick-stale-tasks-2026-12`)
 - TASKS.md: ticked 2 stale boxes, each evidenced by commit:
 
